@@ -5,6 +5,7 @@ import StockDetail from "./pages/StockDetail";
 import Compare from "./pages/Compare";
 import Sectors from "./pages/Sectors";
 import Navbar from "./components/Navbar";
+import Footer from "./components/Footer";
 import { Toaster } from "./components/ui/sonner";
 import "@/App.css";
 
@@ -20,6 +21,7 @@ function App() {
           <Route path="/compare" element={<Compare />} />
           <Route path="/sectors" element={<Sectors />} />
         </Routes>
+        <Footer />
         <Toaster />
       </BrowserRouter>
     </div>
